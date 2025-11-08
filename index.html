@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keripik Rempeyek – Renyah dan Gurih | Jualan Bu Riska</title>
+  <meta name="description" content="Keripik rempeyek renyah dan gurih, homemade Jualan Bu Riska. Harga 60k/pack (toples 5 liter). Lokasi Panreng Lautang, Jl. A. Nohong. Pesan via WhatsApp sekarang.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --orange-500:#f29b1f;
+      --orange-600:#ec7e17;
+      --orange-700:#d95a12;
+      --cream:#fff7e6;
+      --bg:#fffaf1;
+      --text:#2c2c2c;
+      --muted:#6e6e6e;
+      --radius:18px;
+      --shadow:0 10px 30px rgba(0,0,0,.12);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:"Poppins",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    a{color:inherit;text-decoration:none}
+
+    /* NAVBAR */
+    .navbar{
+      position:sticky;top:0;z-index:20;
+      background:rgba(255,250,241,.96);
+      backdrop-filter:blur(8px);
+      border-bottom:1px solid rgba(0,0,0,.04);
+    }
+    .nav-inner{
+      width:min(1100px,92%);margin-inline:auto;
+      display:flex;align-items:center;justify-content:space-between;
+      padding:10px 0;
+    }
+    .logo{
+      display:flex;align-items:center;gap:10px;font-weight:800;
+    }
+    .logo-badge{
+      width:40px;height:40px;border-radius:50%;
+      background:linear-gradient(135deg,var(--orange-600),var(--orange-700));
+      display:grid;place-items:center;color:#fff;font-size:20px;
+      box-shadow:0 4px 12px rgba(0,0,0,.22);
+    }
+    .logo-text small{display:block;font-size:.7rem;color:var(--muted);font-weight:600;margin-top:-4px}
+    .nav-links{display:flex;gap:20px;font-weight:600;font-size:.9rem}
+    .nav-links a:hover{color:var(--orange-700)}
+
+    /* HERO */
+    .hero{
+      width:min(1100px,92%);
+      margin:24px auto 16px;
+      display:grid;grid-template-columns:1.1fr .9fr;
+      gap:26px;align-items:center;
+    }
+    .hero-title{
+      font-size:clamp(28px,5vw,42px);
+      font-weight:800;
+      margin-bottom:6px;
+    }
+    .hero-sub{color:#fff;background:var(--orange-600);display:inline-block;
+      padding:6px 12px;border-radius:999px;font-size:.85rem;font-weight:600;
+      box-shadow:var(--shadow);margin-bottom:10px;
+    }
+    .hero-price{margin-top:10px;font-weight:700;color:var(--orange-700)}
+    .hero-cta{margin-top:16px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;
+      padding:11px 16px;border-radius:14px;border:none;cursor:pointer;
+      font-weight:700;font-size:.9rem;box-shadow:var(--shadow);
+    }
+    .btn-primary{background:var(--orange-600);color:#fff}
+    .btn-primary:hover{background:var(--orange-700)}
+    .btn-ghost{background:#fff;border:1px solid rgba(0,0,0,.06);color:var(--muted)}
+    .hero-img img{
+      width:100%;height:auto;border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      border:3px solid rgba(255,255,255,.8);
+      background:#fff;
+    }
+
+    /* SECTION GENERIC */
+    section{padding:26px 0}
+    .container{width:min(1100px,92%);margin-inline:auto}
+    .section-head{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+    .section-head span{
+      width:9px;height:9px;border-radius:50%;background:var(--orange-600);
+    }
+    .section-head h2{font-size:1.4rem}
+
+    /* MENU SECTION */
+    .menu-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+      gap:16px;
+    }
+    .card{
+      background:var(--cream);
+      border-radius:16px;
+      border:1px solid rgba(0,0,0,.04);
+      padding:14px 14px 16px;
+      box-shadow:var(--shadow);
+    }
+    .card-title{font-weight:700;margin-bottom:4px}
+    .card-badge{
+      display:inline-block;
+      background:#fff;border-radius:999px;
+      border:1px solid rgba(0,0,0,.04);
+      padding:3px 10px;
+      font-size:.75rem;
+      color:var(--orange-700);
+      margin-bottom:6px;
+      font-weight:600;
+    }
+    .card p{font-size:.85rem;color:var(--muted)}
+
+    /* ABOUT */
+    .about-box{
+      background:#fff;
+      border-radius:16px;
+      border:1px solid rgba(0,0,0,.04);
+      padding:18px;
+      box-shadow:var(--shadow);
+    }
+
+    /* CONTACT */
+    .contact-grid{
+      display:grid;
+      grid-template-columns:1.1fr .9fr;
+      gap:18px;
+      align-items:flex-start;
+    }
+    .contact-box{
+      background:var(--cream);
+      border-radius:16px;
+      border:1px solid rgba(0,0,0,.04);
+      padding:18px;
+      box-shadow:var(--shadow);
+      font-size:.92rem;
+    }
+    .contact-item{display:flex;align-items:flex-start;gap:10px;margin-bottom:8px}
+    .contact-icon{
+      width:26px;height:26px;border-radius:50%;
+      display:grid;place-items:center;
+      background:#fff;border:1px solid rgba(0,0,0,.06);
+      font-size:.9rem;
+    }
+
+    /* FOOTER */
+    footer{
+      margin-top:16px;
+      border-top:1px solid rgba(0,0,0,.08);
+      background:#fff;
+    }
+    .footer-inner{
+      width:min(1100px,92%);
+      margin-inline:auto;
+      padding:14px 0 18px;
+      display:flex;flex-wrap:wrap;gap:10px;
+      align-items:center;justify-content:space-between;
+      font-size:.8rem;color:var(--muted);
+    }
+    .footer-social{display:flex;gap:12px}
+
+    /* RESPONSIVE */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .hero-img{order:-1}
+      .contact-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">
+        <div class="logo-badge">🥜</div>
+        <div class="logo-text">
+          Keripik Rempeyek
+          <small>Jualan Bu Riska</small>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#produk">Produk</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="home" class="hero">
+    <div>
+      <div class="hero-sub">Homemade • Renyah dan Gurih</div>
+      <h1 class="hero-title">Keripik Rempeyek Bu Riska</h1>
+      <p>Rasakan kerenyahan rempeyek kacang yang gurih dan nagih, cocok untuk teman ngopi, nonton, dan oleh-oleh keluarga.</p>
+      <p class="hero-price">💰 60k / pack (toples 5 liter)</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://wa.me/6282318777274?text=Halo%20Bu%20Riska%2C%20saya%20mau%20pesan%20keripik%20rempeyek." target="_blank" rel="noopener">
+          Pesan via WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="#produk">Lihat Produk</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <!-- Ganti nama file jika berbeda -->
+      <img src="poster-rempeyek.jpeg" alt="Poster Keripik Rempeyek Bu Riska – Renyah dan Gurih">
+    </div>
+  </main>
+
+  <!-- PRODUK -->
+  <section id="produk" class="container">
+    <div class="section-head">
+      <span></span><h2>Produk Keripik Rempeyek</h2>
+    </div>
+    <div class="menu-grid">
+      <article class="card">
+        <div class="card-badge">Harga 60k/pack</div>
+        <div class="card-title">Keripik Rempeyek Kacang</div>
+        <p>Satu pack berisi toples 5 liter rempeyek kacang yang renyah dan gurih. Cocok untuk stok camilan di rumah atau dibawa sebagai buah tangan.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- TENTANG -->
+  <section id="tentang" class="container">
+    <div class="section-head">
+      <span></span><h2>Tentang Jualan Bu Riska</h2>
+    </div>
+    <div class="about-box">
+      <p><strong>Keripik Rempeyek Bu Riska</strong> adalah usaha rumahan yang berfokus pada rempeyek kacang renyah dan gurih. Semua dibuat secara <em>homemade</em> dengan bahan berkualitas, minyak baru, dan proses penggorengan yang terjaga kebersihannya.</p>
+      <p>Camilan ini cocok untuk segala suasana: teman minum teh, bekal perjalanan, hingga sajian tamu di rumah maupun di kantor.</p>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="kontak" class="container">
+    <div class="section-head">
+      <span></span><h2>Kontak & Lokasi</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-box">
+        <h3 style="margin-bottom:8px;">Pesan Sekarang</h3>
+        <p>Silakan hubungi Bu Riska untuk pemesanan, info stok, atau kerja sama titip jual.</p>
+        <a class="btn btn-primary" style="margin-top:12px;display:inline-flex;"
+           href="https://wa.me/6282318777274?text=Halo%20Bu%20Riska%2C%20saya%20mau%20pesan%20keripik%20rempeyek."
+           target="_blank" rel="noopener">
+          WhatsApp: 0823-1877-7274
+        </a>
+      </div>
+      <div class="contact-box">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <strong>Alamat</strong><br>
+            Panreng Lautang<br>
+            Jl. A. Nohong
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <strong>Telepon / WA</strong><br>
+            <a href="tel:+6282318777274">0823-1877-7274</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📘</div>
+          <div>
+            <strong>Facebook</strong><br>
+            <a href="https://facebook.com/IKKAFIQA" target="_blank" rel="noopener">IKKA FIQa</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span>© <span id="year"></span> Keripik Rempeyek Bu Riska. All rights reserved.</span>
+      <div class="footer-social">
+        <a href="https://wa.me/6282318777274" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://facebook.com/IKKAFIQA" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
